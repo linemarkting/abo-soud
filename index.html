@@ -10,6 +10,32 @@
     <meta name="keywords" content="نخيل الكويت, تنظيف نخيل, زراعة نخيل, تكريب نخيل, تلقيح نخيل, رش دوا النخيل, بيع نخيل, شرا نخيل, مقاول نخيل, خدمة نخيل, أشجار الكويت">
     <meta name="location" content="Kuwait">
 
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17942485570"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-17942485570');
+    </script>
+
+    <!-- Event snippet for مجيد conversion page -->
+    <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-17942485570/gkuMCMuCiuccEMK00utC',
+          'event_callback': callback
+      });
+      return false;
+    }
+    </script>
+
     <!-- Fonts & Performance -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -792,7 +818,7 @@
 
     <nav class="navbar">
         <div class="logo"><i class="fas fa-palm-tree"></i> نخيل الكويت - أبو سعود</div>
-        <div class="phone-display" onclick="makePhoneCall('97759426')">
+        <div class="phone-display" onclick="handlePhoneClick('97759426')">
             <i class="fas fa-phone-alt"></i> 97759426
         </div>
     </nav>
@@ -804,11 +830,11 @@
         <h1>🌴 <span>أبو سعود الاهوازي</span> - رعاية النخيل والأشجار في الكويت</h1>
         <p>✅ تنظيف وشيل وزراعة النخيل - بيع وشرا وتكريب - تلقيح - رش المبيدات - كل ما تحتاجه النخيل تحت رعايتنا، خبرة في جميع النخيل والأشجار، خدمة جميع مناطق الكويت</p>
         <div class="hero-buttons">
-            <button class="hero-btn secondary-btn" onclick="makePhoneCall('97759426')">
+            <button class="hero-btn secondary-btn" onclick="handlePhoneClick('97759426')">
                 <i class="fas fa-phone-volume"></i>
                 اطلب استشارة مجانية
             </button>
-            <button class="hero-btn whatsapp-btn" onclick="trackWhatsAppClick('https://wa.me/96597759426')">
+            <button class="hero-btn whatsapp-btn" onclick="handleWhatsAppClick('https://wa.me/96597759426')">
                 <i class="fab fa-whatsapp"></i>
                 واتساب فوري
             </button>
@@ -882,19 +908,19 @@
                 <h3 class="package-title">باقة التنظيف والزراعة</h3>
                 <div class="package-price">خدمة متكاملة</div>
                 <ul class="package-features"><li>تنظيف نخيل</li><li>شيل وزراعة</li><li>تهيئة التربة</li><li>ضمان 3 سنوات</li></ul>
-                <button class="package-btn" onclick="makePhoneCall('97759426')">اطلب الخدمة</button>
+                <button class="package-btn" onclick="handlePhoneClick('97759426')">اطلب الخدمة</button>
             </div>
             <div class="package-card">
                 <h3 class="package-title">باقة التكريب والتلقيح</h3>
                 <div class="package-price">إنتاجية عالية</div>
                 <ul class="package-features"><li>تكريب نخيل</li><li>تلقيح احترافي</li><li>متابعة النمو</li><li>ضمان 3 سنوات</li></ul>
-                <button class="package-btn" onclick="makePhoneCall('97759426')">اطلب الخدمة</button>
+                <button class="package-btn" onclick="handlePhoneClick('97759426')">اطلب الخدمة</button>
             </div>
             <div class="package-card">
                 <h3 class="package-title">باقة الرش والوقاية</h3>
                 <div class="package-price">حماية شاملة</div>
                 <ul class="package-features"><li>رش دوا النخيل</li><li>مكافحة آفات</li><li>برامج وقائية</li><li>ضمان 3 سنوات</li></ul>
-                <button class="package-btn" onclick="makePhoneCall('97759426')">اطلب الخدمة</button>
+                <button class="package-btn" onclick="handlePhoneClick('97759426')">اطلب الخدمة</button>
             </div>
         </div>
     </section>
@@ -930,7 +956,7 @@
     <!-- معلومات الاتصال -->
     <div class="contact-info">
         <i class="fas fa-phone-alt"></i> <strong>رقم أبو سعود: 97759426</strong><br>
-        <i class="fab fa-whatsapp"></i> واتساب 24 ساعة: <strong onclick="trackWhatsAppClick('https://wa.me/96597759426')" style="cursor:pointer;">97759426</strong><br>
+        <i class="fab fa-whatsapp"></i> واتساب 24 ساعة: <strong onclick="handleWhatsAppClick('https://wa.me/96597759426')" style="cursor:pointer;">97759426</strong><br>
         <i class="fas fa-map-marker-alt"></i> نغطي جميع مناطق الكويت: العاصمة، حولي، سلوى، الفروانية، الجهراء، مبارك الكبير، الأحمدي، السالمية، الرميثية<br>
         <i class="fas fa-shield-alt"></i> مقاول نخيل معتمد | ضمان الجودة | خدمة فورية | أسعار تنافسية
     </div>
@@ -956,34 +982,58 @@
     </div>
 
     <div class="floating-btns">
-        <button class="floating-btn" onclick="makePhoneCall('97759426')"><i class="fas fa-phone"></i> اتصل الآن</button>
-        <button class="floating-btn floating-whatsapp" onclick="trackWhatsAppClick('https://wa.me/96597759426')"><i class="fab fa-whatsapp"></i> واتساب</button>
+        <button class="floating-btn" onclick="handlePhoneClick('97759426')"><i class="fas fa-phone"></i> اتصل الآن</button>
+        <button class="floating-btn floating-whatsapp" onclick="handleWhatsAppClick('https://wa.me/96597759426')"><i class="fab fa-whatsapp"></i> واتساب</button>
     </div>
 
     <div class="simple-footer">
         <p>🌴 أبو سعود الاهوازي - تنظيف وشيل وزراعة النخيل - بيع وشرا وتكريب - تلقيح - رش دوا - نخيل الكويت</p>
-        <div class="footer-phone" onclick="makePhoneCall('97759426')"><i class="fas fa-phone"></i> 97759426</div>
+        <div class="footer-phone" onclick="handlePhoneClick('97759426')"><i class="fas fa-phone"></i> 97759426</div>
         <p>مقاول نخيل معتمد - ضمان الجودة - أسعار مناسبة - تغطية جميع مناطق الكويت</p>
         <p>جميع الحقوق محفوظة © 2026 | أبو سعود الاهوازي - أفضل خدمة نخيل في الكويت - رقم 97759426</p>
     </div>
 
     <script>
-        function makePhoneCall(phoneNumber) {
-            var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
-            if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
-                if (cleanNumber.startsWith('965')) {
-                    cleanNumber = '+' + cleanNumber;
-                } else {
-                    cleanNumber = '+965' + cleanNumber;
+        // دالة معالجة النقر على رقم الهاتف مع تتبع التحويل
+        function handlePhoneClick(phoneNumber) {
+            // تنفيذ حدث التحويل قبل التوجيه
+            gtag_report_conversion();
+            // تأخير بسيط للسماح بإرسال الحدث، ثم التوجيه
+            setTimeout(function() {
+                var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+                if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
+                    if (cleanNumber.startsWith('965')) {
+                        cleanNumber = '+' + cleanNumber;
+                    } else {
+                        cleanNumber = '+965' + cleanNumber;
+                    }
                 }
-            }
-            var telUrl = 'tel:' + cleanNumber;
-            window.location.href = telUrl;
+                var telUrl = 'tel:' + cleanNumber;
+                window.location.href = telUrl;
+            }, 300);
             return false;
         }
 
-        function trackWhatsAppClick(url) {
-            window.open(url, '_blank');
+        // دالة معالجة النقر على واتساب مع تتبع التحويل
+        function handleWhatsAppClick(url) {
+            gtag_report_conversion();
+            setTimeout(function() {
+                window.open(url, '_blank');
+            }, 300);
+            return false;
+        }
+
+        // دالة التحويل المطلوبة (موجودة بالفعل في الأعلى، لكن نضمن وجودها)
+        function gtag_report_conversion(url) {
+            var callback = function () {
+                if (typeof(url) != 'undefined') {
+                    window.location = url;
+                }
+            };
+            gtag('event', 'conversion', {
+                'send_to': 'AW-17942485570/gkuMCMuCiuccEMK00utC',
+                'event_callback': callback
+            });
             return false;
         }
     </script>
